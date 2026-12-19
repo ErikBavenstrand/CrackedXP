@@ -1,0 +1,9 @@
+{
+  "name": "rxpfree-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static RXPGuides import-string generator with a CLI to swap in newer guides.",
+  "scripts": {
+    "update": "node scripts/update-guide.js"
+  }
+}
